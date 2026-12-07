@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Professional resume of Wesley Barrett, System Administrator and Cyber Analyst.">
+  <meta name="theme-color" content="#101722">
+  <title>Wesley Barrett | System Administrator &amp; Cyber Analyst</title>
+  <style>
+:root {
+  color-scheme: dark;
+  --bg: #101722;
+  --bg-alt: #131e2b;
+  --panel: #182433;
+  --line: #2a394b;
+  --text: #edf2f7;
+  --muted: #a5b2c2;
+  --soft: #78899d;
+  --accent: #78a9df;
+  --accent-bright: #9bc6f4;
+  --content: 1120px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 86px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+.container { width: min(var(--content), calc(100% - 56px)); margin: 0 auto; }
+.skip-link { position: absolute; left: -9999px; top: 10px; z-index: 10; padding: 10px 14px; background: white; color: #111; }
+.skip-link:focus { left: 10px; }
+.site-header {
+  position: sticky; top: 0; z-index: 5;
+  background: rgba(16, 23, 34, .94);
+  border-bottom: 1px solid rgba(120, 145, 170, .16);
+  backdrop-filter: blur(14px);
+}
+.header-inner { min-height: 76px; display: flex; align-items: center; justify-content: space-between; }
+.brand { font: 800 1.25rem Arial, Helvetica, sans-serif; letter-spacing: -.08em; text-decoration: none; }
+.brand span { color: var(--accent); }
+nav { display: flex; gap: clamp(18px, 3vw, 38px); }
+nav a { color: var(--muted); font-size: .82rem; text-decoration: none; transition: color .2s; }
+nav a:hover, nav a:focus-visible { color: var(--accent-bright); }
+.hero { position: relative; overflow: hidden; padding: clamp(86px, 12vw, 150px) 0 clamp(82px, 10vw, 125px); border-bottom: 1px solid var(--line); }
+.hero-content { position: relative; z-index: 1; }
+.eyebrow { display: flex; align-items: center; gap: 10px; color: var(--accent-bright); font-size: .72rem; font-weight: 700; letter-spacing: .17em; }
+.status-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 14px rgba(120,169,223,.6); }
+h1, h2, h3, h4, p { margin-top: 0; }
+h1 { margin: 26px 0 12px; font: 800 clamp(4.2rem, 10vw, 7.6rem)/.94 Arial, Helvetica, sans-serif; letter-spacing: -.085em; }
+h1 span { color: var(--accent); }
+.hero-role { margin: 26px 0 12px; color: #dce5ef; font: 500 clamp(1.1rem, 2vw, 1.45rem) Arial, Helvetica, sans-serif; letter-spacing: -.025em; }
+.hero-role span { color: var(--accent); padding: 0 7px; }
+.contact-line { display: flex; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: .9rem; }
+.contact-separator { color: var(--accent); }
+.hero-mark { position: absolute; right: max(2vw, calc((100vw - var(--content))/2 - 30px)); top: 50%; transform: translateY(-48%); color: rgba(120,169,223,.045); font: 800 clamp(12rem, 29vw, 25rem)/1 Arial, Helvetica, sans-serif; letter-spacing: -.12em; user-select: none; }
+.section { padding: clamp(66px, 8vw, 104px) 0; border-bottom: 1px solid var(--line); }
+.section-alt { background: var(--bg-alt); }
+.section-grid { display: grid; grid-template-columns: 245px minmax(0, 1fr); gap: clamp(35px, 7vw, 95px); }
+.section-label { align-self: start; }
+.section-label h2 { color: var(--accent-bright); margin: 0; font: 700 clamp(1.55rem, 3vw, 2rem)/1.2 Arial, Helvetica, sans-serif; letter-spacing: -.055em; }
+.section-content { min-width: 0; }
+.summary-copy { max-width: 740px; }
+.summary-copy p { color: var(--muted); margin-bottom: 14px; }
+.summary-copy .lead { color: var(--text); font: 500 clamp(1.125rem, 2.1vw, 1.5rem)/1.5 Arial, Helvetica, sans-serif; letter-spacing: -.025em; }
+.skills-grid { display: grid; grid-template-columns: 1fr; gap: 0; }
+.skill-group { padding: 0 0 23px; margin-bottom: 20px; border-bottom: 1px solid var(--line); }
+.skill-group h3, .credential h3, .education-content h3 { margin-bottom: 8px; font: 700 1.02rem Arial, Helvetica, sans-serif; }
+.skill-group h3 { color: var(--accent-bright); }
+.skill-group p { margin: 0; color: var(--muted); font-size: .91rem; line-height: 1.75; }
+.experience-list { display: flex; flex-direction: column; gap: 58px; }
+.job { min-width: 0; }
+.job-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.job-heading h3 { color: var(--accent); margin: 0 0 2px; font: 700 1.65rem Arial, Helvetica, sans-serif; letter-spacing: -.04em; }
+.job-title { margin: 0; color: var(--accent-bright); font-size: .92rem; }
+.job-date { margin: 7px 0 0; color: var(--soft); font-size: .82rem; white-space: nowrap; }
+.job-intro { margin: 20px 0 30px; color: var(--muted); }
+.assignment { margin: 30px 0 0 17px; padding-left: 25px; border-left: 0; }
+.assignment-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 20px; margin-bottom: 13px; }
+.assignment-heading h4 { margin: 0; font: 700 1.12rem Arial, Helvetica, sans-serif; }
+.assignment-heading span { color: var(--soft); font-size: .78rem; }
+.assignment-heading i { color: var(--accent); font-style: normal; padding: 0 3px; }
+ul { margin: 0; padding-left: 19px; }
+li { color: var(--muted); padding-left: 5px; margin: 0 0 10px; line-height: 1.7; }
+li::marker { color: var(--accent); }
+.previous-job { padding-top: 32px; border-top: 1px solid var(--line); }
+.previous-job ul { margin-top: 18px; }
+.credentials { border-top: 1px solid var(--line); }
+.credential { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; padding: 24px 0; border-bottom: 1px solid var(--line); }
+.credential h3 { margin: 0 0 5px; }
+.credential p { max-width: 620px; margin: 0; color: var(--muted); font-size: .9rem; }
+.credential-mark { color: #52677e; font: 700 .85rem Arial, Helvetica, sans-serif; }
+.education-content h3 { margin: 0 0 24px; font-size: 1.25rem; }
+.degree-list { border-top: 1px solid var(--line); }
+.degree-list div { display: grid; grid-template-columns: 1fr 1.25fr 55px; gap: 16px; padding: 17px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.degree-list span { color: var(--muted); font-size: .88rem; }
+.degree-list strong { font-size: .92rem; font-weight: 600; }
+.degree-list time { color: var(--soft); font-size: .85rem; text-align: right; }
+.site-footer { padding: 25px 0; }
+.footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 18px; color: var(--soft); font-size: .8rem; }
+.footer-inner span:first-child { color: var(--muted); font-weight: 600; }
+.footer-inner a { color: var(--accent-bright); text-decoration: none; }
+@media (max-width: 760px) {
+  .container { width: min(100% - 40px, var(--content)); }
+  .header-inner { min-height: 68px; }
+  nav { gap: 15px; }
+  nav a { font-size: .75rem; }
+  .section-grid { grid-template-columns: 1fr; gap: 28px; }
+  .section-label h2 br { display: none; }
+    .hero-mark { right: -35px; top: 58%; opacity: .7; }
+  .job-heading { display: block; }
+  .job-date { margin-top: 8px; }
+}
+@media (max-width: 520px) {
+  .container { width: calc(100% - 36px); }
+  nav { gap: 11px; }
+  nav a { font-size: .69rem; }
+  .brand { font-size: 1.1rem; }
+  .hero { padding: 82px 0 76px; }
+  h1 { font-size: clamp(3.2rem, 13vw, 5.4rem); letter-spacing: -.075em; }
+  .contact-line { gap: 5px 8px; font-size: .78rem; }
+  .skills-grid { grid-template-columns: 1fr; gap: 0; }
+  .assignment { margin-left: 4px; padding-left: 17px; }
+  .assignment-heading { display: block; }
+  .assignment-heading span { display: block; margin-top: 4px; }
+  .degree-list div { grid-template-columns: 1fr auto; gap: 3px 12px; }
+  .degree-list span { grid-column: 1 / -1; }
+  .degree-list time { grid-column: 2; grid-row: 2; }
+  .footer-inner { flex-wrap: wrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
+
+</style>
+  
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Wesley Barrett home">WB<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#summary">Profile</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#development">Certifications</a>
+        <a href="#education">Education</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-content">
+        <p class="eyebrow"><span class="status-dot"></span> IT SYSTEMS &amp; CYBERSECURITY</p>
+        <h1>Wesley Barrett.</h1>
+        <p class="hero-role">System Administrator <span>/</span> Cyber Analyst</p>
+        <div class="contact-line">
+          <span>Decatur, Alabama</span>
+          <span class="contact-separator">·</span>
+          <span>Phone number</span>
+          <span class="contact-separator">·</span>
+          <span>Email address</span>
+        </div>
+      </div>
+      <div class="hero-mark" aria-hidden="true">WB</div>
+    </section>
+
+    <section class="section" id="summary">
+      <div class="container section-grid">
+        <div class="section-label">
+          <h2>Professional<br>Summary</h2>
+        </div>
+        <div class="section-content summary-copy">
+          <p class="lead">System Administrator/Cyber Analyst experienced in securing and supporting multi-client IT environments.</p>
+          <p>Hands-on expertise in Active Directory, Microsoft Entra ID, Microsoft 365, security investigations, log monitoring, firewall administration, and network segmentation. Supported approximately 40 organizations and more than 500 users, including DoD contractors subject to NIST SP 800-171 requirements.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="container section-grid">
+        <div class="section-label">
+          <h2>Technical<br>Skills</h2>
+        </div>
+        <div class="section-content skills-grid">
+          <article class="skill-group">
+            <h3>Security</h3>
+            <p>Log monitoring, authentication investigations/account remediation, firewall analysis, Splunk threat-hunting training</p>
+          </article>
+          <article class="skill-group">
+            <h3>Identity</h3>
+            <p>Active Directory, Entra ID, Microsoft 365, Exchange, SSO, Conditional Access, Duo MFA, Certificate Services</p>
+          </article>
+          <article class="skill-group">
+            <h3>Networking</h3>
+            <p>pfSense, VLANs, OpenVPN, Cisco, Meraki, Ubiquiti UniFi</p>
+          </article>
+          <article class="skill-group">
+            <h3>Infrastructure</h3>
+            <p>Windows Server, Proxmox, Synology NAS, DNS, DHCP</p>
+          </article>
+          <article class="skill-group">
+            <h3>Automation</h3>
+            <p>PowerShell, Ansible, Python, SQL</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container section-grid">
+        <div class="section-label">
+          <h2>Professional<br>Experience</h2>
+        </div>
+        <div class="section-content experience-list">
+          <article class="job">
+            <div class="job-heading">
+              <div>
+                <h3>Cyburity</h3>
+                <p class="job-title">System Administrator / Cyber Analyst</p>
+              </div>
+              <p class="job-date">December 2020 – Present</p>
+            </div>
+            <p class="job-intro">Supported approximately 40 client organizations with a combined population of 500+ users. Worked across server, firewall, and client environments for all 40 organizations and performed the bulk of infrastructure setup and configuration for at least 20. Approximately 85% of clients were DoD contractors.</p>
+
+            <div class="assignment">
+              <div class="assignment-heading">
+                <h4>Clearview Cancer Institute</h4>
+                <span>Client Assignment <i aria-hidden="true">·</i> June 2026 – Present</span>
+              </div>
+              <ul>
+                <li>Assess and improve infrastructure across multiple facilities, including server racks, network cabling, equipment labeling, and Visio documentation.</li>
+                <li>Configure VLANs and firewall rules to segment devices, restrict network traffic, and limit unnecessary internet access.</li>
+                <li>Deploy managed power distribution units and cellular modems for backup out-of-band connectivity.</li>
+                <li>Monitor Microsoft 365 sign-in activity and investigate suspicious authentication attempts.</li>
+              </ul>
+            </div>
+
+            <div class="assignment">
+              <div class="assignment-heading">
+                <h4>Managed Services &amp; Security Support</h4>
+                <span>December 2020 – May 2026</span>
+              </div>
+              <ul>
+                <li>Investigated suspicious Entra ID and Microsoft 365 sign-ins, including out-of-country authentication attempts, and performed account remediation.</li>
+                <li>Monitored firewall, Windows, and NAS logs through Cyburity's internal log aggregation platform; configured log forwarding and investigated suspicious activity.</li>
+                <li>Participated in weekly threat briefings with the National Defense Cyber Alliance (NDCA).</li>
+                <li>Independently administered Active Directory, including users, groups, organizational units, Group Policy, and domain controllers.</li>
+                <li>Managed Entra ID and Microsoft 365 users, groups, application registrations, SSO applications, licensing, Exchange, and SharePoint permissions.</li>
+                <li>Configured pfSense firewalls, firewall rules, VLANs, IP and port aliases, and OpenVPN connections, including site-to-site VPNs.</li>
+                <li>Configured Cisco and Ubiquiti network equipment, including switch ports, wireless access points, and inter-VLAN restrictions.</li>
+                <li>Deployed Proxmox hosts, virtual machines, and Synology NAS devices; integrated NAS systems with Active Directory and centralized logging.</li>
+                <li>Wrote PowerShell scripts to automate Windows Server configuration, Active Directory, DHCP, Certificate Services, Group Policy, and user provisioning from Microsoft 365 data.</li>
+                <li>Supported NIST SP 800-171 environments, documented technical procedures, and participated in two authorized physical security assessments.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job previous-job">
+            <div class="job-heading">
+              <div>
+                <h3>Magnolia River Services</h3>
+                <p class="job-title">IT Support / Asset Management</p>
+              </div>
+              <p class="job-date">October 2017 – December 2020</p>
+            </div>
+            <ul>
+              <li>Implemented and maintained Snipe-IT asset inventory; provided technical support for more than 60 internal and 200 remote employees.</li>
+              <li>Developed Python and PHP tools integrated with SQL databases to track mobile phone renewals and computer replacement schedules.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="development">
+      <div class="container section-grid">
+        <div class="section-label">
+          <h2>Certifications &amp;<br>Development</h2>
+        </div>
+        <div class="section-content credentials">
+          <article class="credential">
+            <div>
+              <h3>CompTIA Security+</h3>
+              <p>Earned 2021; expired 2024</p>
+            </div>
+            <span class="credential-mark" aria-hidden="true">01</span>
+          </article>
+          <article class="credential">
+            <div>
+              <h3>National Defense Cyber Alliance</h3>
+              <p>Threat-hunting course using Splunk to investigate multiple log types from partner organizations</p>
+            </div>
+            <span class="credential-mark" aria-hidden="true">02</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="container section-grid">
+        <div class="section-label">
+          <h2>Education</h2>
+        </div>
+        <div class="section-content education-content">
+          <h3>Calhoun Community College</h3>
+          <div class="degree-list">
+            <div><span>Associate of Applied Science</span><strong>Cybersecurity</strong><time>2021</time></div>
+            <div><span>Associate of Applied Science</span><strong>Computer Programming</strong><time>2004</time></div>
+            <div><span>Associate of Applied Science</span><strong>General Computing</strong><time>2004</time></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Wesley Barrett</span>
+      <span>Decatur, Alabama</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
